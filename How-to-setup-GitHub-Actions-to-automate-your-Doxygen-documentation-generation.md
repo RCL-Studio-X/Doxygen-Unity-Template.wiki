@@ -70,3 +70,8 @@ jobs:
 
 ### Step 4: Set up Github Actions in your repository's settings.
 
+1. Go to your repository on the github website:
+2. Settings → Pages → Source → GitHub Actions
+This tells GitHub that Actions will handle deployment.
+<img width="1805" height="716" alt="image" src="https://github.com/user-attachments/assets/d2bae324-17b9-4e10-b491-35dd3beef31e" />
+
