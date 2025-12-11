@@ -7,11 +7,16 @@ Make sure this is set as your `INPUT_FILTER` in your `Doxyfile`.
 INPUT_FILTER           = bash tooltip_filter.sh
 ```
 
-### Step 2: Create a Github Actions Workflow.
+### Step 2: Ensure that `tooltip_filter.sh` is in your project folder.
+
+- [Download the script](https://github.com/RCL-Studio-X/Doxygen-Unity-Template/blob/main/tooltip_filter.sh) and place it in your project folder.
+- Commit this file to your main branch on Github.
+
+### Step 3: Create a Github Actions Workflow.
 
 1. Create a folder called `.github` in your project folder.
 2. Create a folder in `.github` called `workflows`.
-3. In the `workflows` folder, add a file called `doxygen.yml` and paste the following text into it. Commit this file to the main branch on your GitHub repository.
+3. In the `workflows` folder, add a file called `doxygen.yml` and paste the text below into it, or [download it from this repository](https://github.com/RCL-Studio-X/Doxygen-Unity-Template/blob/main/.github/workflows/doxygen.yml). Commit this file to the main branch on your GitHub repository.
 ```yml
 name: Generate Doxygen Documentation
 
@@ -62,3 +67,6 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 ```
+
+### Step 4: Set up Github Actions in your repository's settings.
+
