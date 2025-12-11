@@ -42,7 +42,7 @@ To do this, we can assign a script to the `INPUT_FILTER` parameter in the `Doxyf
 
 ### Step 4: Generate the documentation with Doxygen on your own computer
 
-This step is not needed if you are planning on generating documentation with Github Actions.
+This step is not needed if you are planning on [generating documentation with Github Actions](https://github.com/RCL-Studio-X/Doxygen-Unity-Template/wiki/How-to-setup-GitHub-Actions-to-automate-your-Doxygen-documentation-generation).
 
 1. [Download Doxygen](https://www.doxygen.nl/download.html).
 2. Ensure Doxygen is in your PATH ([How to do add to PATH on Windows](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/) | [How to add to PATH on Linux](https://phoenixnap.com/kb/linux-add-to-path)).
