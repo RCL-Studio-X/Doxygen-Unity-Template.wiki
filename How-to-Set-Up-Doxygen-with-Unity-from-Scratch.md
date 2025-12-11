@@ -1,6 +1,6 @@
 ### Step 1: Set up your Unity project
 
-This may go without saying, but create your Unity projecct. Connect it to a version control program such as Git or Github if you so desire.
+This may go without saying, but create your Unity project. Connect it to a version control program such as Git or Github if you so desire.
 
 ### Step 2: Set up your Doxyfile
 
