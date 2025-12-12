@@ -14,7 +14,7 @@ Parameters to edit in the `Doxyfile`:
 - `PROJECT_BRIEF`: set this to a short description of your project.
 - `PROJECT_LOGO` and `PROJECT_ICON`: set these to the filenames of PNG images placed in the root of your project folder (The folder containing the folders `Assets`, `Packages`, and `ProjectSettings` in it). Make sure to follow the width and height rules as outlined in the comments in the Doxyfile.
 - `OUTPUT_DIRECTORY`: set this to `docs` (For those using Git version control, add `docs` to your `.gitignore`).
-- `INPUT`: set to `Assets/_Scripts` or wherever your scripts folder is located.
+- `INPUT`: set to `Assets/_Scripts` or wherever your scripts folder is located. The Doxyfile is setup such that it will recursively search this folder.
 
 ### Step 3: Tooltip to XML documentation conversion
 
