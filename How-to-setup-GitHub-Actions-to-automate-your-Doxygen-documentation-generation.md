@@ -16,61 +16,14 @@ INPUT_FILTER           = bash tooltip_filter.sh
 
 1. Go to your repository on the Github website:
 2. Settings → Pages → Source → Change to `GitHub Actions`
-This tells GitHub that Actions will handle deployment.
+
+This tells GitHub that Actions will handle deployment of your repository's website.
 
 ### Step 4: Create a Github Actions Workflow.
 
 1. Create a folder called `.github` in your project folder.
 2. Create a folder in `.github` called `workflows`.
-3. In the `workflows` folder, add a file called `doxygen.yml` and paste the text below into it, or [download it from this repository](https://github.com/RCL-Studio-X/Doxygen-Unity-Template/blob/main/.github/workflows/doxygen.yml). Commit this file to the main branch on your GitHub repository.
-```yml
-name: Generate Doxygen Documentation
+3. [Download `doxygen.yml`](https://github.com/RCL-Studio-X/Doxygen-Unity-Template/blob/main/.github/workflows/doxygen.yml) from this repository, and place it in the `workflows` folder.
+4. Commit and push this to your main branch, and your website should now be live. You can check for the website link in the Pages section of your repository's settings.
 
-on:
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: chmod tooltip_filter.sh
-        run: chmod +x tooltip_filter.sh
-
-      - name: Install Doxygen
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y doxygen graphviz
-
-      - name: Build Documentation
-        run: doxygen Doxyfile
-
-      - name: Upload documentation artifact (docs folder)
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: ./docs
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
-```
-
+Now every time you push to the main branch, your C# documentation will automatically be generated and published to your repository's website.
