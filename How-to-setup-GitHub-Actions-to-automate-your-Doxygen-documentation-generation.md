@@ -1,5 +1,7 @@
 This tutorial assumes you have completed the previous tutorial, [How to set up Doxygen for your Unity project from scratch](https://github.com/RCL-Studio-X/Doxygen-Unity-Template/wiki/How-to-Set-Up-Doxygen-with-Unity-from-Scratch). Please make sure you have finished that tutorial first before starting this one.
 
+This tutorial will only work if your project is public or if you have a paid Github account.
+
 ### Step 1: Set up your Doxyfile.
 
 Make sure this is set as your `INPUT_FILTER` in your `Doxyfile`.
